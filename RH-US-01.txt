@@ -1,0 +1,14 @@
+Card serial : RH-US-01
+Trello card : RH-US-01 - Register as a recipient or hospital
+Module      : Recipient/Hospital
+
+Labels   : Recipient/Hospital, Priority: High
+Estimate : 1d
+Description:
+As a Recipient/Hospital, I want to register as a recipient or hospital, so that I can request blood through the system.
+Acceptance criteria: The account is created and is awaiting admin verification.
+Checklist:
+Enter registration details
+Validate the form
+Create the account
+Show the status: awaiting admin verification

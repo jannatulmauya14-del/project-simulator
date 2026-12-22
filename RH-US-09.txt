@@ -1,0 +1,12 @@
+Card serial : RH-US-09
+Trello card : RH-US-09 - View my request history
+Module      : Recipient/Hospital
+
+Labels   : Recipient/Hospital, Priority: Low
+Estimate : 1d
+Description:
+As a Recipient/Hospital, I want to view my request history, so that I can keep a record of past requests.
+Acceptance criteria: A history table is shown with date, blood group and status.
+Checklist:
+Display the request history table
+Show date, blood group and status for each request

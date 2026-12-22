@@ -1,0 +1,13 @@
+Card serial : RH-US-03
+Trello card : RH-US-03 - Check blood availability by blood group
+Module      : Recipient/Hospital
+
+Labels   : Recipient/Hospital, Priority: High
+Estimate : 1d
+Description:
+As a Recipient/Hospital, I want to check blood availability by blood group, so that I know if the blood I need is in stock.
+Acceptance criteria: Available units are shown for the selected group.
+Checklist:
+Select a blood group
+Display the available units for that group
+Show a clear message when no units are available
