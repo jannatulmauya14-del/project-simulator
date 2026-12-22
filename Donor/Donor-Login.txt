@@ -1,0 +1,11 @@
+Card Serial: US-02
+Title: Donor Login
+
+Description:
+As a donor, I want to log in to my account
+so that I can access my donor dashboard.
+
+Acceptance Criteria:
+1. Donor can enter email and password.
+2. System validates login information.
+3. Donor can access the dashboard.
