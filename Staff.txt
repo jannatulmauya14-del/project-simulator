@@ -1,0 +1,8 @@
+T-01 
+Staff can log in to the system using their email and password
+
+T-02 
+Staff can view the dashboard to monitor blood donation activities and important information
+
+T-03
+Staff can manage donor information, including adding updating searching and deleting donor records
