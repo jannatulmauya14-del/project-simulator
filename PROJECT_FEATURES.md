@@ -54,3 +54,10 @@
 - **Branch:** `feature/recipient-hospital`
 - **User story:** As a Recipient/Hospital, I want to log in to my account, so that I can manage my requests securely.
 - **Acceptance criteria:** Valid credentials open the dashboard.
+
+## RH-US-03: Check blood availability by blood group
+
+- **Module:** Recipient/Hospital
+- **Branch:** `feature/recipient-hospital`
+- **User story:** As a Recipient/Hospital, I want to check blood availability by blood group, so that I know if the blood I need is in stock.
+- **Acceptance criteria:** Available units are shown for the selected group.

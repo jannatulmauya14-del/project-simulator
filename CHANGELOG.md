@@ -8,3 +8,4 @@
 
 - RH-US-01: Register as a recipient or hospital.
 - RH-US-02: Log in to my account.
+- RH-US-03: Check blood availability by blood group.
