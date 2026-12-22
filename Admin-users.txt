@@ -1,0 +1,15 @@
+Card ID: A-01
+Title: Manage Users
+
+User Story:
+As an Admin, I want to view and manage registered users so that I can control user access to the Blood Donation Management System.
+
+Acceptance Criteria:
+1. Display the list of registered users.
+2. Show each user's name, role, and account status.
+3. Provide an option to add a new user.
+4. Provide an Edit action for users whose information can be updated.
+5. Provide a Delete action to remove a user.
+6. For users with Pending status, provide an Approve action.
+7. Display user roles such as Staff, Donor, Hospital, Recipient, and Camp Organizer.
+8. Display account statuses such as Active and Pending.
