@@ -61,3 +61,10 @@
 - **Branch:** `feature/recipient-hospital`
 - **User story:** As a Recipient/Hospital, I want to check blood availability by blood group, so that I know if the blood I need is in stock.
 - **Acceptance criteria:** Available units are shown for the selected group.
+
+## RH-US-04: Search blood availability by location
+
+- **Module:** Recipient/Hospital
+- **Branch:** `feature/recipient-hospital`
+- **User story:** As a Recipient/Hospital, I want to search blood availability by location, so that I can find the nearest blood bank.
+- **Acceptance criteria:** Results filtered by location are shown.

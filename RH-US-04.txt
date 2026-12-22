@@ -1,0 +1,13 @@
+Card serial : RH-US-04
+Trello card : RH-US-04 - Search blood availability by location
+Module      : Recipient/Hospital
+
+Labels   : Recipient/Hospital, Priority: Medium
+Estimate : 1d
+Description:
+As a Recipient/Hospital, I want to search blood availability by location, so that I can find the nearest blood bank.
+Acceptance criteria: Results filtered by location are shown.
+Checklist:
+Select a location or area
+Display blood banks and available units for that location
+Show a clear message when no result matches
