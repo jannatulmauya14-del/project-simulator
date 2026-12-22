@@ -68,3 +68,10 @@
 - **Branch:** `feature/recipient-hospital`
 - **User story:** As a Recipient/Hospital, I want to search blood availability by location, so that I can find the nearest blood bank.
 - **Acceptance criteria:** Results filtered by location are shown.
+
+## RH-US-06: Submit an emergency blood request
+
+- **Module:** Recipient/Hospital
+- **Branch:** `feature/recipient-hospital`
+- **User story:** As a Recipient/Hospital, I want to submit an emergency blood request, so that a critical patient gets blood immediately.
+- **Acceptance criteria:** The request is marked Emergency and shown first in the staff list.
