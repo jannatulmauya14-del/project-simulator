@@ -1,0 +1,11 @@
+Card ID: T-02
+Title: Verify Blood Data Update
+
+User Story:
+As a Camp Organizer, I want to verify that the collected blood data is updated in the central system so that the blood bank has accurate and up-to-date stock information.
+
+Acceptance Criteria:
+1. View collected blood information.
+2. Verify collected blood data.
+3. Check whether data is updated in the central system.
+4. Display update status.
