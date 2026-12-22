@@ -6,3 +6,4 @@
 
 \- Added Camp Organizer features for creating camp details, verifying blood data updates, and viewing donor records.
 
+- RH-US-01: Register as a recipient or hospital.

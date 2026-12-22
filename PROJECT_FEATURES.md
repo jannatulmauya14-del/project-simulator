@@ -40,3 +40,10 @@
 
 \- Check and manage documented donor information.
 
+
+## RH-US-01: Register as a recipient or hospital
+
+- **Module:** Recipient/Hospital
+- **Branch:** `feature/recipient-hospital`
+- **User story:** As a Recipient/Hospital, I want to register as a recipient or hospital, so that I can request blood through the system.
+- **Acceptance criteria:** The account is created and is awaiting admin verification.
