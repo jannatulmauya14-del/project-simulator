@@ -47,3 +47,10 @@
 - **Branch:** `feature/recipient-hospital`
 - **User story:** As a Recipient/Hospital, I want to register as a recipient or hospital, so that I can request blood through the system.
 - **Acceptance criteria:** The account is created and is awaiting admin verification.
+
+## RH-US-02: Log in to my account
+
+- **Module:** Recipient/Hospital
+- **Branch:** `feature/recipient-hospital`
+- **User story:** As a Recipient/Hospital, I want to log in to my account, so that I can manage my requests securely.
+- **Acceptance criteria:** Valid credentials open the dashboard.
