@@ -1,0 +1,14 @@
+Card serial : RH-US-02
+Trello card : RH-US-02 - Log in to my account
+Module      : Recipient/Hospital
+
+Labels   : Recipient/Hospital, Priority: High
+Estimate : 1d
+Description:
+As a Recipient/Hospital, I want to log in to my account, so that I can manage my requests securely.
+Acceptance criteria: Valid credentials open the dashboard.
+Checklist:
+Enter email or username
+Enter password
+Validate credentials and open the dashboard
+Display an error message for invalid credentials
