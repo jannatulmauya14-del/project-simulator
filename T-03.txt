@@ -1,0 +1,11 @@
+Card ID: T-03
+Title: View Donor Records
+
+User Story:
+As a Camp Organizer, I want to view the donor records collected during a camp so that I can check and manage the documented donor information.
+
+Acceptance Criteria:
+1. View donor records collected during a camp.
+2. Display donor information.
+3. Check documented donor information.
+4. Manage donor records.
