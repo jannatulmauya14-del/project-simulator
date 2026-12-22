@@ -75,3 +75,10 @@
 - **Branch:** `feature/recipient-hospital`
 - **User story:** As a Recipient/Hospital, I want to submit an emergency blood request, so that a critical patient gets blood immediately.
 - **Acceptance criteria:** The request is marked Emergency and shown first in the staff list.
+
+## RH-US-09: View my request history
+
+- **Module:** Recipient/Hospital
+- **Branch:** `feature/recipient-hospital`
+- **User story:** As a Recipient/Hospital, I want to view my request history, so that I can keep a record of past requests.
+- **Acceptance criteria:** A history table is shown with date, blood group and status.

@@ -11,3 +11,4 @@
 - RH-US-03: Check blood availability by blood group.
 - RH-US-04: Search blood availability by location.
 - RH-US-06: Submit an emergency blood request.
+- RH-US-09: View my request history.
