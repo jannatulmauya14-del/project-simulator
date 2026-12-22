@@ -1,0 +1,11 @@
+Card Serial: US-01
+Title: Donor Registration
+
+Description:
+As a donor, I want to register an account
+so that I can become a blood donor.
+
+Acceptance Criteria:
+1. Donor can enter personal information.
+2. Donor can select blood group.
+3. Donor can submit registration.
