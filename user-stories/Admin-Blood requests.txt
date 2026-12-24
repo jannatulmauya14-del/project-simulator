@@ -1,0 +1,13 @@
+Card ID: T-03
+Title: Manage Blood Requests
+
+User Story:
+As an Admin, I want to review and manage blood requests so that I can approve or reject requests submitted by hospitals or recipients.
+
+Acceptance Criteria:
+1. Display the list of blood requests.
+2. Show each requester's name, requested blood group, number of units, and request status.
+3. Provide an Approve action for pending requests.
+4. Provide a Reject action for pending requests.
+5. Display the request status, such as Pending.
+6. Update the request status after the Admin approves or rejects a request.

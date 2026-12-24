@@ -1,0 +1,14 @@
+Card ID: T-02
+Title: View Admin Dashboard
+
+User Story:
+As an Admin, I want to view a dashboard containing blood inventory and system summaries so that I can monitor the overall status of the Blood Donation Management System.
+
+Acceptance Criteria:
+1. Display the total number of blood units.
+2. Display the number of pending blood requests.
+3. Display the total number of users.
+4. Show a Blood Stock table.
+5. Display each blood group's name and available unit count in the table.
+6. Show the stock status for each blood group, such as Available or Low.
+7. Include the blood groups A+, A-, B+, B-, AB+, AB-, O+, and O- in the stock overview.
